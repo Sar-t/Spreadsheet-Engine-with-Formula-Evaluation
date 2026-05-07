@@ -2,6 +2,10 @@
 
 A lightweight spreadsheet application built with React that supports formulas, dependency tracking, automatic recalculation, and circular dependency detection.
 
+## Repository
+
+GitHub: https://github.com/Sar-t/Spreadsheet-Engine-with-Formula-Evaluation
+
 ## Features
 
 - Dynamic rows and columns.
